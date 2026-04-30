@@ -1,0 +1,20 @@
+scan_profile:
+  name: "example-sweep"
+  rate: 1000
+  max_hosts_per_country: null
+
+countries:
+  - code: VE
+    priority: high
+    exclude_cidrs: []
+
+  - code: US
+    priority: medium
+    exclude_cidrs:
+      - "10.0.0.0/8"
+      - "172.16.0.0/12"
+      - "192.168.0.0/16"
+
+  - code: NL
+    priority: low
+    exclude_cidrs: []
