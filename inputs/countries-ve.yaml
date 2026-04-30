@@ -1,0 +1,10 @@
+scan_profile:
+  name: "panos-ve"
+  rate: 3000
+  max_hosts_per_country: null
+
+countries:
+  - code: VE
+    priority: high
+    exclude_cidrs: []
+    notes: "Venezuela"
