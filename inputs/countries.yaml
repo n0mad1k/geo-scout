@@ -10,11 +10,6 @@ countries:
     exclude_cidrs: []
     notes: "Russia"
 
-  - code: CN
-    priority: high
-    exclude_cidrs: []
-    notes: "China"
-
   - code: IR
     priority: high
     exclude_cidrs: []
